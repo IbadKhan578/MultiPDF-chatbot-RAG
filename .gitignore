@@ -1,0 +1,22 @@
+# virtual environment
+venv/
+env/
+.venv/
+
+# environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# FAISS / local DB files (if any)
+*.faiss
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
